@@ -1,8 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Phone, Mail, MapPin } from 'lucide-react';
+import { Phone, Mail, MapPin, Menu, X } from 'lucide-react';
 
 export default function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
 
   const navLinks = [
@@ -12,6 +13,8 @@ export default function Navbar() {
     { name: 'Gallery', path: '/gallery' },
     { name: 'Contact Us', path: '/contact' },
   ];
+
+  const closeMenu = () => setMenuOpen(false);
 
   return (
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
@@ -46,7 +49,7 @@ export default function Navbar() {
       </div>
       
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
-        <Link to="/" className="flex items-center gap-2">
+        <Link to="/" className="flex items-center gap-2" onClick={closeMenu}>
           <div className="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center text-white font-bold text-xl">
             SS
           </div>
@@ -66,11 +69,57 @@ export default function Navbar() {
             </Link>
           ))}
         </nav>
-        
-        <Link to="/contact" className="bg-brand-gold text-brand-blue-dark font-bold py-2 px-6 rounded-full shadow-md hover:bg-yellow-400 hover:shadow-lg transition-all transform hover:-translate-y-1">
-          Get a Quote
-        </Link>
+
+        <div className="flex items-center gap-3">
+          <Link to="/contact" className="hidden sm:inline-block bg-brand-gold text-brand-blue-dark font-bold py-2 px-6 rounded-full shadow-md hover:bg-yellow-400 hover:shadow-lg transition-all transform hover:-translate-y-1">
+            Get a Quote
+          </Link>
+          
+          <button
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="md:hidden p-2 text-brand-blue-dark hover:text-brand-mint transition-colors"
+            aria-label="Toggle menu"
+          >
+            {menuOpen ? <X size={28} /> : <Menu size={28} />}
+          </button>
+        </div>
       </div>
+
+      {menuOpen && (
+        <div className="fixed inset-0 z-40 md:hidden">
+          <div className="absolute inset-0 bg-black/40" onClick={closeMenu} />
+          <div className="absolute top-0 right-0 w-72 h-full bg-white shadow-2xl pt-24 pb-6 px-6 overflow-y-auto">
+            <nav className="flex flex-col gap-2">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.name}
+                  to={link.path}
+                  onClick={closeMenu}
+                  className={`py-3 px-4 rounded-xl text-lg font-bold transition-colors ${
+                    location.pathname === link.path
+                      ? 'bg-brand-blue text-white'
+                      : 'text-brand-blue-dark hover:bg-gray-100'
+                  }`}
+                >
+                  {link.name}
+                </Link>
+              ))}
+              <div className="border-t border-gray-100 my-4 pt-4 space-y-3 text-sm text-gray-600">
+                <div className="flex items-center gap-2"><Phone size={16} /> +91 98765 43210</div>
+                <div className="flex items-center gap-2"><Mail size={16} /> info@ssenterprises.com</div>
+                <div className="flex items-center gap-2"><MapPin size={16} /> Ghatkopar West, Mumbai</div>
+              </div>
+              <Link
+                to="/contact"
+                onClick={closeMenu}
+                className="mt-2 bg-brand-gold text-brand-blue-dark font-bold py-3 px-6 rounded-xl text-center shadow-md"
+              >
+                Get a Quote
+              </Link>
+            </nav>
+          </div>
+        </div>
+      )}
     </header>
   );
 }
