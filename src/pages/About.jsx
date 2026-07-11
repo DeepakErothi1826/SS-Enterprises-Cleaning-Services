@@ -72,7 +72,7 @@ export default function About() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 whileHover={{ y: -10 }}
               >
-                <img src="/images/cleaner.jpg" alt="Team at work" className="w-full h-full object-cover" />
+                <img src="./images/cleaner.jpg" alt="Team at work" className="w-full h-full object-cover" />
               </motion.div>
               
               <motion.div 
@@ -82,7 +82,7 @@ export default function About() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 whileHover={{ y: -10 }}
               >
-                <img src="/images/upholstery.jpg" alt="Detail cleaning" className="w-full h-full object-cover" />
+                <img src="./images/upholstery.jpg" alt="Detail cleaning" className="w-full h-full object-cover" />
               </motion.div>
 
               <motion.div 
@@ -91,7 +91,7 @@ export default function About() {
                 animate={{ opacity: 1, scale: 1, rotate: 360 }}
                 transition={{ opacity: { duration: 0.6, delay: 0.6 }, scale: { duration: 0.6, delay: 0.6 }, rotate: { repeat: Infinity, duration: 20, ease: "linear" } }}
               >
-                <img src="/images/bathroom.jpg" alt="Equipment" className="w-full h-full object-cover" />
+                <img src="./images/bathroom.jpg" alt="Equipment" className="w-full h-full object-cover" />
               </motion.div>
             </div>
           </div>

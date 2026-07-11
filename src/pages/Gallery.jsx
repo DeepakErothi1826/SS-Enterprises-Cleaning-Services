@@ -4,21 +4,21 @@ import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import { Maximize2, Star, Sofa, Building2, Bath, UtensilsCrossed, Milestone } from 'lucide-react';
 
 const galleryImages = [
-  "/images/upholstery.jpg",
-  "/images/bathroom.jpg",
-  "/images/cleaner.jpg",
-  "/images/windows.jpg",
-  "/images/construction.jpg",
-  "/images/promo.jpg",
-  "/images/living-room.jpg",
-  "/images/clean-home.jpg",
-  "/images/interior.jpg",
-  "/images/gallery-10.jpg",
-  "/images/gallery-11.jpg",
-  "/images/gallery-12.jpg",
-  "/images/gallery-13.jpg",
-  "/images/gallery-14.jpg",
-  "/images/gallery-15.jpg",
+  "./images/upholstery.jpg",
+  "./images/bathroom.jpg",
+  "./images/cleaner.jpg",
+  "./images/windows.jpg",
+  "./images/construction.jpg",
+  "./images/promo.jpg",
+  "./images/living-room.jpg",
+  "./images/clean-home.jpg",
+  "./images/interior.jpg",
+  "./images/gallery-10.jpg",
+  "./images/gallery-11.jpg",
+  "./images/gallery-12.jpg",
+  "./images/gallery-13.jpg",
+  "./images/gallery-14.jpg",
+  "./images/gallery-15.jpg",
 ];
 
 const categories = [
@@ -122,8 +122,8 @@ export default function Gallery() {
           <div className="bg-gray-50 p-4 md:p-8 rounded-[2rem] shadow-xl border border-gray-100 max-w-5xl mx-auto">
             <h3 className="text-2xl font-bold text-center text-brand-blue-dark mb-8">Sofa Deep Cleaning - Chembur Client</h3>
             <BeforeAfterSlider 
-              beforeImage="/images/before-sofa.jpg"
-              afterImage="/images/after-sofa.jpg"
+              beforeImage="./images/before-sofa.jpg"
+              afterImage="./images/after-sofa.jpg"
             />
           </div>
         </motion.div>
@@ -139,8 +139,8 @@ export default function Gallery() {
           <div className="bg-gray-50 p-4 md:p-8 rounded-[2rem] shadow-xl border border-gray-100 max-w-5xl mx-auto">
             <h3 className="text-2xl font-bold text-center text-brand-blue-dark mb-8">Kitchen Deep Cleaning - Mulund Client</h3>
             <BeforeAfterSlider 
-              beforeImage="/images/before-kitchen.jpg"
-              afterImage="/images/after-kitchen.jpg"
+              beforeImage="./images/before-kitchen.jpg"
+              afterImage="./images/after-kitchen.jpg"
             />
           </div>
         </motion.div>

@@ -114,56 +114,56 @@ export default function Services() {
     {
       title: "Carpet & Upholstery",
       price: "300",
-      img: "/images/upholstery.jpg",
+      img: "./images/upholstery.jpg",
       desc: "Deep extraction cleaning to remove dust mites, allergens, and stubborn stains.",
       includes: ["Pre-treatment of spots & stains", "Hot water extraction method", "Fabric protection application", "Deodorizing and sanitizing"]
     },
     {
       title: "Full Home Deep Cleaning",
       price: "2500",
-      img: "/images/cleaner.jpg",
+      img: "./images/cleaner.jpg",
       desc: "Top-to-bottom intensive cleaning for homes requiring a reset.",
       includes: ["All rooms, bathrooms & kitchen", "Inside cabinets & appliances", "Fan & light fixture dusting", "Floor scrubbing & sanitization"]
     },
     {
       title: "Window Washing Wizards",
       price: "500",
-      img: "/images/windows.jpg",
+      img: "./images/windows.jpg",
       desc: "Streak-free interior and exterior window cleaning for crystal clear views.",
       includes: ["Glass cleaning inside & out", "Window sill & track cleaning", "Screen dusting & washing", "Hard water stain removal"]
     },
     {
       title: "Post-Construction",
       price: "4000",
-      img: "/images/construction.jpg",
+      img: "./images/construction.jpg",
       desc: "Specialized removal of fine drywall dust and construction debris.",
       includes: ["Heavy dust removal", "Sticker & residue removal", "Detailed vacuuming of all crevices", "Multi-stage floor cleaning"]
     },
     {
       title: "Kitchen Deep Cleaning",
       price: "1500",
-      img: "/images/kitchen.jpg",
+      img: "./images/kitchen.jpg",
       desc: "Degreasing and sanitizing every surface in your kitchen from top to bottom.",
       includes: ["Chimney & exhaust cleaning", "Oven & hob degreasing", "Inside cabinet & drawer wipe-down", "Sink & counter deep scrub"]
     },
     {
       title: "Bathroom Deep Cleaning",
       price: "1200",
-      img: "/images/bathroom.jpg",
+      img: "./images/bathroom.jpg",
       desc: "Restore the sparkle to your bathroom with our thorough cleaning process.",
       includes: ["Tile & grout scrubbing", "Toilet deep sanitization", "Mirror & glass polishing", "Mold & mildew treatment"]
     },
     {
       title: "Office & Commercial",
       price: "5000",
-      img: "/images/office.jpg",
+      img: "./images/office.jpg",
       desc: "Keep your workspace hygienic and presentable for employees and clients.",
       includes: ["Workstation & desk sanitization", "Floor vacuuming & mopping", "Waste disposal & bin cleaning", "High-touch point disinfection"]
     },
     {
       title: "Moving In/Out Cleaning",
       price: "3000",
-      img: "/images/moving.jpg",
+      img: "./images/moving.jpg",
       desc: "Make your move stress-free with a complete clean of your old or new property.",
       includes: ["Full property deep clean", "Inside cupboard & shelf cleaning", "Floor & wall spot cleaning", "Balcony & window cleaning"]
     },

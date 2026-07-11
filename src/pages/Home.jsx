@@ -73,7 +73,7 @@ export default function Home() {
               <div className="relative w-full h-[500px] flex justify-center items-center">
                 <div className="absolute inset-0 bg-brand-gold/20 rounded-full blur-3xl transform -translate-y-10"></div>
                 <img 
-                  src="/images/cleaner.jpg" 
+                  src="./images/cleaner.jpg" 
                   alt="Professional Cleaner" 
                   className="relative z-10 w-full max-w-md object-cover rounded-3xl shadow-2xl border-4 border-white"
                 />
@@ -253,7 +253,7 @@ export default function Home() {
             
             <div className="relative z-10 w-full md:w-1/3">
               <img 
-                src="/images/promo.jpg" 
+                src="./images/promo.jpg" 
                 alt="Cleaning Promo" 
                 className="w-full h-64 object-cover rounded-2xl shadow-lg border-4 border-brand-blue-light"
               />
