@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Phone, Mail, MapPin, Menu, X } from 'lucide-react';
+import { Phone, MapPin, Menu, X } from 'lucide-react';
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -23,15 +23,11 @@ export default function Navbar() {
           <div className="flex gap-6">
             <div className="flex items-center gap-2">
               <Phone size={16} />
-              <span>+91 98765 43210</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Mail size={16} />
-              <span>info@ssenterprises.com</span>
+              <span>+91 96645 63202</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin size={16} />
-              <span>Ghatkopar West, Mumbai</span>
+              <span>Sewri, Mumbai</span>
             </div>
           </div>
           <div className="flex gap-4">
@@ -51,9 +47,9 @@ export default function Navbar() {
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <Link to="/" className="flex items-center gap-2" onClick={closeMenu}>
           <div className="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center text-white font-bold text-xl">
-            SS
+            DW
           </div>
-          <span className="text-2xl font-bold text-brand-blue-dark hidden sm:block">Enterprises</span>
+          <span className="text-2xl font-bold text-brand-blue-dark hidden sm:block">Dynamic Warriors</span>
         </Link>
         
         <nav className="hidden md:flex gap-8 items-center">
@@ -105,9 +101,8 @@ export default function Navbar() {
                 </Link>
               ))}
               <div className="border-t border-gray-100 my-4 pt-4 space-y-3 text-sm text-gray-600">
-                <div className="flex items-center gap-2"><Phone size={16} /> +91 98765 43210</div>
-                <div className="flex items-center gap-2"><Mail size={16} /> info@ssenterprises.com</div>
-                <div className="flex items-center gap-2"><MapPin size={16} /> Ghatkopar West, Mumbai</div>
+                <div className="flex items-center gap-2"><Phone size={16} /> +91 96645 63202</div>
+                <div className="flex items-center gap-2"><MapPin size={16} /> Sewri, Mumbai</div>
               </div>
               <Link
                 to="/contact"
